@@ -4,19 +4,9 @@ pluginManagement {
         mavenCentral()
         gradlePluginPortal()
     }
-
     plugins {
         id 'com.android.library' version '8.13.0' apply false
     }
 }
 
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
-    repositories {
-        google()
-        mavenCentral()
-        maven { url 'https://developer.huawei.com/repo/' }
-    }
-}
-
-rootProject.name = 'agconnect_core'
+rootProject.name = 'huawei_analytics'
